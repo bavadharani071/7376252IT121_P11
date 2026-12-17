@@ -1,0 +1,11 @@
+No|Name|Type|HP|Attack|Defence|Speed|EvolvesTo
+004|Flamelet|Fire|45|50|40|60|005
+005|Blazora|Fire|70|65|55|80|008
+008|Pyrodrake|Fire|120|90|80|100|-
+006|Leafling|Grass|80|30|50|40|007
+007|Florabeast|Grass|110|55|70|55|-
+009|Aquafin|Water|60|45|50|65|010
+010|Hydragon|Water|100|75|70|85|-
+011|Voltix|Electric|55|65|35|90|-
+012|Rockhorn|Rock|90|60|85|30|-
+013|Thunderclaw|Electric|75|80|45|95|-
